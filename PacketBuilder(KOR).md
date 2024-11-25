@@ -1,0 +1,1 @@
+PacketBuilder의 Append Type 중 CLR, CSharp, Custom은 모두 똑같은 방식입니다. 그렇기 때문에 눈에 편한 어떤걸 쓰셔도 상관없습니다.
