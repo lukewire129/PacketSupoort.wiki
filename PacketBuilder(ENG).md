@@ -1,0 +1,1 @@
+PacketBuilder's Append Types CLR, CSharp, and Custom all work the same way, so you can use whatever you're comfortable with.
